@@ -109,3 +109,11 @@ let employees = [{"eid":"3452","ename":"Bertine","gender":"Male"},
             }
         }
         console.log("Number of Female Employees: ", no_female_emps)
+        
+      let no_male_emps=0
+        for (let emp of employees) {
+            if (emp.gender === "Male") {
+                no_male_emps++;
+            }
+        }
+        console.log("Number of Male Employees: ", no_male_emps)
