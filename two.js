@@ -12,4 +12,4 @@ for (let user of users){
     if (user.gender ==="Female"){
     console.log(user.uname);
 }
-}
+}  
